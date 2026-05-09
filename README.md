@@ -47,7 +47,7 @@ As shown below, the inferred masks predicted by our segmentation model trained b
 <br>
 <h3>1. Dataset Citation</h3>
 The dataset used here was taken from <br><br>
-<a href="https://www.kaggle.com/datasets/ujjwalsinha01/gastrointestinal-disease-detection">b
+<a href="https://www.kaggle.com/datasets/ujjwalsinha01/gastrointestinal-disease-detection">
 <b>Gastrointestinal-Disease-Detection</b>
 </a><b>Endoscopic Gastrointestinal Polyp Image Dataset Catalog </b>by Ujjwal Sinha and Dr. Kaliprasanna.
 <br><br>
