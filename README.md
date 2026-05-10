@@ -180,7 +180,7 @@ We resized all images and masks to be 512x512 pixels from the original various s
 and converted them PNG format. 
 <br><br>
 <b>Step 4</b><br>
-We regenerated a multiclass annotation (mask) files by applying a segmentation (inference) method of
+We regenerated  multiclass annotation (mask) files by applying a segmentation (inference) method of
  a TensorFlow-FlexUNet-Image-Segmentaion-Model trained by the 
 augmented PNG Gastrointestinal-Disease dataset with colorized masks, without human annotation experts.
 <br><br>
